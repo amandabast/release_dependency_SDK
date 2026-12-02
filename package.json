@@ -1,0 +1,9 @@
+{
+  "name": "release-dependency-sdk",
+  "private": true,
+  "dependencies": {
+    "@openai/agents": "0.21.0",
+    "markdown-it": "15.0.3",
+    "mcp-remote": "0.17.2"
+  }
+}

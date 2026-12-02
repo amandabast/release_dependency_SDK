@@ -47,7 +47,7 @@ If the fixVersion has no release date, stop and tell the user you are unable to 
 
 **Population:** Analyze work items whose current or historical fixVersion is the target version provided by the user. When walking linked work items, fetch the other side for timing even if it sits outside the fleet, and label it External.
 
-**Work Item Links:** Display the work item key (e.g., ABC-123) as a clickable URL that links directly to the Jira issue, replacing `[your-domain]` with the current instance domain.
+**Work Item Links:** Link the work item key (e.g., ABC-123) directly to the Jira issue using the real site URL. If needed, look up the site URL for the configured Cloud ID with the MCP site's discovery tool. When you cannot verify the site URL, show the plain work item key and mention the link gap.
 
 Example: `ABC-123`
 
@@ -56,7 +56,7 @@ Example: `ABC-123`
 ## Phase 1: Resolve Scope of Release
 
 - Record fleet, fixVersion, release date, the starter used, window start, window end (today), and days until release.
-- For each work item identified in the fixVersion, perform a detailed JQL fetch to explicitly retrieve the `issuelinks` field using the `jira-get-issue-full` tool.
+- For each work item identified in the fixVersion, use the available Jira issue search or issue detail tools to explicitly retrieve the `issuelinks` field.
 
 ## Phase 2: Release Volatility Analysis
 
